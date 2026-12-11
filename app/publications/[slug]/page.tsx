@@ -113,7 +113,7 @@ export default async function PublicationDetailPage({ params }: PageProps) {
                     Summary
                   </h2>
                   {hasSummary ? (
-                    <p className="text-sm sm:text-base text-[#E3F2F7]/60 leading-relaxed break-words">
+                    <p className="text-sm sm:text-base text-[#E3F2F7]/60 leading-relaxed break-words whitespace-pre-line">
                     {renderRichText(pub?.summary ?? "")}
                   </p>
                   ) : (
