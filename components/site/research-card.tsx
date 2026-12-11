@@ -1,9 +1,6 @@
 "use client";
 
-"use client";
-
 import { ResearchArea } from "@/lib/data";
-import { motion } from "framer-motion";
 import * as LucideIcons from "lucide-react";
 import { LucideProps } from "lucide-react";
 import React from "react";
@@ -19,7 +16,7 @@ interface ResearchCardProps {
   compact?: boolean;
 }
 
-export function ResearchCard({ area, index, compact }: ResearchCardProps) {
+export function ResearchCard({ area, compact }: ResearchCardProps) {
   const iconName = area?.icon ?? "Circle";
   const IconComponent =
     customIcons?.[iconName] ??
@@ -27,13 +24,7 @@ export function ResearchCard({ area, index, compact }: ResearchCardProps) {
   const Icon = IconComponent ?? LucideIcons.Circle;
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 16 }}
-      whileInView={{ opacity: 1, y: 0, transitionEnd: { transform: "none" } }}
-      viewport={{ once: true, margin: "-30px" }}
-      transition={{ duration: 0.35, delay: (index ?? 0) * 0.05 }}
-      className="h-full surface surface-hover overflow-hidden group"
-    >
+    <div className="h-full surface surface-hover overflow-hidden group">
       <div className="p-7">
         <div className="flex flex-col gap-5">
           <div className="w-11 h-11 rounded-full bg-[#102132] flex items-center justify-center group-hover:bg-[#00E5FF]/10 transition-colors">
@@ -54,6 +45,6 @@ export function ResearchCard({ area, index, compact }: ResearchCardProps) {
           </div>
         </div>
       </div>
-    </motion.div>
+    </div>
   );
 }

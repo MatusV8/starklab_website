@@ -1,7 +1,6 @@
 "use client";
 
 import { LabEvent } from "@/lib/data";
-import { motion } from "framer-motion";
 import { Calendar, Newspaper } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
@@ -28,14 +27,7 @@ export function EventsStrip({ events }: EventsStripProps) {
         {(list ?? [])?.map?.((event: LabEvent, idx: number) => {
           const hasImage = (event?.image?.length ?? 0) > 0;
           return (
-            <motion.div
-              key={event?.id ?? idx}
-              initial={{ opacity: 0, y: 16 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-30px" }}
-              transition={{ duration: 0.35, delay: (idx ?? 0) * 0.05 }}
-              className="h-full"
-            >
+            <div key={event?.id ?? idx} className="h-full">
               <Link
                 href="/events"
                 className="group flex flex-col h-full surface surface-hover overflow-hidden hover:shadow-[var(--shadow-md)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00E5FF]"
@@ -80,7 +72,7 @@ export function EventsStrip({ events }: EventsStripProps) {
                   </p>
                 </div>
               </Link>
-            </motion.div>
+            </div>
           );
         }) ?? null}
       </div>
