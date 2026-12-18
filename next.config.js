@@ -3,7 +3,7 @@ const nextConfig = {
   poweredByHeader: false,
   images: { unoptimized: true },
   // Lets another device on the local network open the dev server.
-  allowedDevOrigins: ['192.168.230.116'],
+  allowedDevOrigins: [],
   async headers() {
     return [
       {
