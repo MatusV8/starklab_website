@@ -4,6 +4,7 @@ import { vacanciesInfo } from "@/lib/data";
 import { GraduationCap, Briefcase, FlaskConical, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import { safeExternalUrl } from "@/lib/security";
+import { Reveal } from "@/components/site/reveal";
 
 const icons = [GraduationCap, Briefcase, FlaskConical];
 
@@ -13,8 +14,9 @@ export function VacancyCards() {
       {(vacanciesInfo?.positions ?? [])?.map?.((pos: any, idx: number) => {
         const Icon = icons?.[idx] ?? Briefcase;
         return (
-          <div
+          <Reveal
             key={pos?.title ?? idx}
+            index={idx}
             className="surface surface-hover p-7 hover:shadow-[var(--shadow-md)] group"
           >
             <div className="w-11 h-11 rounded-full bg-[#102132] flex items-center justify-center mb-5 group-hover:bg-[#00E5FF]/10 transition-colors">
@@ -43,7 +45,7 @@ export function VacancyCards() {
                 {pos?.applyLabel ?? "Contact Us"}
               </Link>
             )}
-          </div>
+          </Reveal>
         );
       }) ?? null}
     </div>

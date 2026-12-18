@@ -1,10 +1,10 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { CalendarDays, ExternalLink, Presentation, Star, Users } from "lucide-react";
 import { JournalClubEntry } from "@/lib/journal-club";
 import { PaperInfo } from "@/lib/paper-info";
 import { safeExternalUrl } from "@/lib/security";
+import { Reveal } from "@/components/site/reveal";
 
 interface JournalClubCardProps {
   entry: JournalClubEntry;
@@ -125,11 +125,8 @@ export function JournalClubCard({
   const singleInfo = hasMain ? mainPaper : shortPaper;
 
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 16 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "-40px" }}
-      transition={{ duration: 0.4, delay: Math.min((index ?? 0) * 0.04, 0.3) }}
+    <Reveal
+      index={index}
       className={`surface p-6 sm:p-7 transition-colors ${
         highlighted ? "border-[#00E5FF]/35" : ""
       }`}
@@ -177,6 +174,6 @@ export function JournalClubCard({
           />
         </div>
       )}
-    </motion.div>
+    </Reveal>
   );
 }

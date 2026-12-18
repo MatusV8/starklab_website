@@ -54,7 +54,7 @@ export default function HomePage() {
                 href="/events"
                 className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#00E5FF] hover:text-[#5CEFFF] transition-colors">
 
-                  All events <ArrowRight size={15} />
+                  All news & events <ArrowRight size={15} />
                 </Link>
               </div>
             </div>

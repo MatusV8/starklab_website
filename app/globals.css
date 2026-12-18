@@ -103,13 +103,14 @@
 @layer components {
   /* Card surface used across the site: the fill melts into the band and a
      hairline border (white/7) draws the edge — Linear-style seamless look.
-     !important on the hover lift so it wins over framer-motion's inline
-     `transform: none` left on the element after its entrance animation. */
+     The hover lift uses `translate`, not `transform`: the scroll-in
+     animation (components/site/reveal.tsx) drives `transform`, so the two
+     never clash and a card can have both on one element. */
   .surface {
     @apply bg-[#0C1727] rounded-[18px] ring-1 ring-white/[0.07] shadow-[var(--shadow-sm)];
   }
   .surface-hover {
-    @apply transition-[box-shadow,transform] duration-300;
+    @apply transition-[box-shadow,translate] duration-300;
   }
   .surface-hover:hover {
     /* Keep the ring in the composed box-shadow so the hairline doesn't
@@ -118,7 +119,7 @@
       var(--tw-ring-offset-shadow, 0 0 #0000),
       var(--tw-ring-shadow, 0 0 #0000),
       var(--shadow-md) !important;
-    transform: translateY(-0.125rem) !important;
+    translate: 0 -0.125rem;
   }
   /* Small uppercase label above headings */
   /* Shared text sizes for cards across all pages — change them here.

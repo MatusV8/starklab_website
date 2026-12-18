@@ -5,6 +5,7 @@ import { LabEvent } from "@/lib/data";
 import { Calendar, Expand } from "lucide-react";
 import Image from "next/image";
 import { ImageLightbox } from "@/components/site/image-lightbox";
+import { Reveal } from "@/components/site/reveal";
 import { renderRichText } from "@/lib/rich-text";
 
 interface EventCardProps {
@@ -55,7 +56,7 @@ export function EventCard({ event, index }: EventCardProps) {
 
   return (
     <>
-    <div className="surface surface-hover overflow-hidden">
+    <Reveal index={index} className="surface surface-hover overflow-hidden">
       <div
         className={`flex flex-col ${
           isEven ? "md:flex-row" : "md:flex-row-reverse"
@@ -112,7 +113,7 @@ export function EventCard({ event, index }: EventCardProps) {
       : {
           display: "-webkit-box",
           WebkitBoxOrient: "vertical",
-          WebkitLineClamp: 4,
+          WebkitLineClamp: 6,
           overflow: "hidden",
         }),
   }}
@@ -130,7 +131,7 @@ export function EventCard({ event, index }: EventCardProps) {
 )}
         </div>
       </div>
-      </div>
+    </Reveal>
 
       <ImageLightbox
         src={zoomed ? event?.image ?? null : null}

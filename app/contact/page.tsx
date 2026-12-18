@@ -1,5 +1,6 @@
 import { Footer } from "@/components/site/footer";
 import { PageHero } from "@/components/site/page-hero";
+import { Reveal } from "@/components/site/reveal";
 import { labInfo, contactInfo } from "@/lib/data";
 import { MapPin, Mail, Phone, Building, Users } from "lucide-react";
 
@@ -37,14 +38,14 @@ export default function ContactPage() {
 
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {points.map((point, idx) => (
-                <div key={point?.title ?? idx} className="surface p-6 min-w-0">
+                <Reveal key={point?.title ?? idx} index={idx} className="surface p-6 min-w-0">
                   <h3 className="type-card-title-sm text-[#E3F2F7] mb-2 break-words">
                     {point?.title ?? ""}
                   </h3>
                   <p className="type-card-body text-[#E3F2F7]/60 break-words">
                     {point?.text ?? ""}
                   </p>
-                </div>
+                </Reveal>
               ))}
             </div>
           </section>
@@ -57,7 +58,7 @@ export default function ContactPage() {
 
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
               {/* Details */}
-              <div className="surface p-7 min-w-0">
+              <Reveal className="surface p-7 min-w-0">
                 <div className="space-y-5">
                   <div className="flex items-start gap-3 min-w-0">
                     <Building size={18} className="shrink-0 mt-0.5 text-[#00E5FF]" />
@@ -101,10 +102,10 @@ export default function ContactPage() {
                     </div>
                   )}
                 </div>
-              </div>
+              </Reveal>
 
               {/* Location */}
-              <div className="surface p-7 min-w-0">
+              <Reveal index={1} className="surface p-7 min-w-0">
                 <div className="aspect-video rounded-lg overflow-hidden bg-[#102132]">
                   {(contactInfo?.mapEmbedUrl?.length ?? 0) > 0 ? (
                     <iframe
@@ -126,7 +127,7 @@ export default function ContactPage() {
                     </div>
                   )}
                 </div>
-              </div>
+              </Reveal>
               </div>
           </section>
         </div>

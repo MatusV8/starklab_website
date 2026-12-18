@@ -60,7 +60,7 @@ export function Navbar() {
                 key={link?.href ?? ""}
                 href={link?.href ?? "/"}
                 aria-current={isActive ? "page" : undefined}
-                className={`relative px-3 py-2 text-[14.5px] font-medium rounded-full transition-colors ${
+                className={`relative px-3 py-2 text-[14.5px] font-medium rounded-full whitespace-nowrap transition-colors ${
                   isActive
                     ? "text-[#E3F2F7]"
                     : "text-[#E3F2F7]/60 hover:text-[#E3F2F7] hover:bg-[#102132]"

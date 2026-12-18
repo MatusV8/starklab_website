@@ -7,7 +7,7 @@ const pageLabels: Record<string, string> = {
   research: "Research",
   members: "Members",
   alumni: "Alumni",
-  events: "Events",
+  events: "News & Events",
   publications: "Publications",
   "journal-club": "Journal Club",
   vacancies: "Vacancies",

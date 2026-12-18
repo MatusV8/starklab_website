@@ -4,8 +4,8 @@ export const revalidate = 300;
 
 import { Footer } from "@/components/site/footer";
 import { getPublicationBySlug } from "@/lib/publications";
-import Image from "next/image";
 import Link from "next/link";
+import { PublicationFigure } from "@/components/site/publication-figure";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ExternalLink, Users, BookOpen, Calendar } from "lucide-react";
 import { safeExternalUrl } from "@/lib/security";
@@ -95,18 +95,11 @@ export default async function PublicationDetailPage({ params }: PageProps) {
             <div className="border-t border-[#E3F2F7]/12 pt-8">
               <div className="flex flex-col md:flex-row gap-7 md:gap-9">
               {hasImage && (
-  <div className="w-full md:w-[300px] shrink-0">
-    <div className="relative w-full aspect-[4/3] rounded-xl overflow-hidden bg-[#102132] border border-[#1A3A4A]">
-      <Image
-        src={pub?.image ?? ""}
-        alt={`Figure from ${pub?.title ?? "the publication"}`}
-        fill
-        className="object-cover"
-        sizes="(max-width: 768px) 100vw, 300px"
-      />
-    </div>
-  </div>
-)}
+                <PublicationFigure
+                  src={pub?.image ?? ""}
+                  title={pub?.title ?? "the publication"}
+                />
+              )}
 
                 <div className="flex-1 min-w-0">
                   <h2 className="font-display text-lg sm:text-xl font-semibold text-[#E3F2F7] mb-3">

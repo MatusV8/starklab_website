@@ -34,7 +34,7 @@ export default function PublicationsPage() {
                 </h3>
                 <div className="space-y-3">
                   {(pubs ?? [])?.map?.((pub: Publication, idx: number) => (
-                    <PublicationCard key={`${pub?.title ?? ""}-${idx}`} pub={pub} />
+                    <PublicationCard key={`${pub?.title ?? ""}-${idx}`} pub={pub} index={idx} />
                   )) ?? null}
                 </div>
               </div>

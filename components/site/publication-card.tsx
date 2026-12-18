@@ -3,14 +3,17 @@
 import { Publication } from "@/lib/data";
 import { FileText, ArrowRight } from "lucide-react";
 import Link from "next/link";
+import { Reveal } from "@/components/site/reveal";
 
 interface PublicationCardProps {
   pub: Publication;
+  /** Position within its year, for the staggered fade-in. */
+  index?: number;
 }
 
-export function PublicationCard({ pub }: PublicationCardProps) {
+export function PublicationCard({ pub, index = 0 }: PublicationCardProps) {
   return (
-    <div>
+    <Reveal index={index}>
       <Link
         href={`/publications/${pub?.slug ?? ""}`}
         className="group block surface surface-hover overflow-hidden hover:shadow-[var(--shadow-md)] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#00E5FF]"
@@ -40,6 +43,6 @@ export function PublicationCard({ pub }: PublicationCardProps) {
           </div>
         </div>
       </Link>
-    </div>
+    </Reveal>
   );
 }

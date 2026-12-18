@@ -14,8 +14,8 @@ export default function EventsPage() {
   return (
     <>
       <main className="pb-20">
-        <PageHero page="events" alt="Events and news"
-            title="Events & News"
+        <PageHero page="events" alt="News and events"
+            title="News & Events"
             subtitle="Highlights from the lab — retreats, publications, awards and milestones."
                   />
         <div className="max-w-[1200px] mx-auto px-4 sm:px-6 pt-14 sm:pt-16">

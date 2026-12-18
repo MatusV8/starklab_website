@@ -48,7 +48,7 @@ export const navLinks = [
   { label: "Home", href: "/" },
   { label: "Research", href: "/research" },
   { label: "Members", href: "/members" },
-  { label: "Events", href: "/events" },
+  { label: "News & Events", href: "/events" },
   { label: "Publications", href: "/publications" },
   { label: "Journal Club", href: "/journal-club" },
   { label: "Vacancies", href: "/vacancies" },
@@ -82,7 +82,7 @@ export const researchAreas: ResearchArea[] = [
     summary:
       "We use interdisciplinary approaches to unravel mechanisms of transcriptional regulation at the molecular scale.",
     description:
-      "Transcription is regulated by transcription factors and cofactors that interact with DNA regulatory elements such as promoters and enhancers. These factors influence the recruitment and activation of RNA polymerase, as well as chromatin structure. Much of our molecular understanding of transcription comes from studies of model promoters containing a TATA-box motif. However, more than 80% of promoters in the human genome lack a TATA box, yet the factors and mechanisms regulating transcription at these promoters remain underexplored. In the Stark lab, we aim to systematically address these questions and define the mechanisms of transcriptional regulation in molecular detail.\n\nTo do this, we take an interdisciplinary approach that combines genetic screening, functional genomics, biochemistry, proteomics, structural biology, and synthetic biology. We use a broad range of cutting-edge technologies and actively develop new methods to enable further discoveries.\n\nPreviously, we identified multiple examples of promoter- and enhancer-type-specific regulation in Drosophila, mouse, and human cells. For example, we showed that distinct types of human enhancers require different cofactors for activation [(Neumayr, Haberle et al., 2022)](https://doi.org/10.1038/s41586-022-04779-x). Similarly, housekeeping and developmental enhancers in Drosophila can be repressed only by specific repressor proteins [(Jacobs et al., 2023)](https://www.science.org/doi/10.1126/science.adf6149).\n\n![**Differential requirements of cofactor proteins for enhancer function** (Neumayr, Haberle et al., 2022).\n**a)** Schematic of the experimental approach. HCT116 cells with a COF of interest tagged by an AID were transfected with a genome-wide STARR-seq library and treated with either IAA to degrade the COF or with a mock control. Enhancer activity across the entire human genome was quantified in the two conditions by sequencing and mapping reporter transcripts. **b)** Effects of COF depletion on enhancer activity.](/images/research/Neumayr2022.png)\n\nWe also developed screening methods such as [TAD-seq](/publications/Arnold2018) and [ORFtag](/publications/Nemcko2024), which enabled the discovery of new activator and repressor proteins. Notably, we identified HCFC1 as a CGI-promoter-specific regulator and, using functional and biochemical assays, described the molecular mechanisms underlying its function [(Nemčko, Sabath et al., 2026)](/publications/Nemcko2025).\n\n![**Use of ORFtag for functional screening.**\n **a** Overview of the ORFtag approach. MOI, multiplicity of infection; Pstrong, strong promoter. **b** Schematic view of three different screens for transcriptional activators (green), repressors (blue) or PTGRs (yellow). eGFP, enhanced GFP; Pmin, minimal promoter. **c** Genome browser screenshots of ORFtag integration sites (vertical lines) in positive (+; top) or negative (–; bottom) strand direction, before (background; gray) and after FACS selection at the genomic locus of each activator (Yap1; green), repressor (Zfp57; blue) and PTGR (Cnot9; yellow) hit emerging from ORFtag screens in mES cells. The log2 odds ratio (log2OR) and FDR are indicated.](/images/research/Nemcko2022.png)",
+      "Transcription is regulated by transcription factors and cofactors that interact with DNA regulatory elements such as promoters and enhancers. These factors influence the recruitment and activation of RNA polymerase, as well as chromatin structure. Much of our molecular understanding of transcription comes from studies of model promoters containing a TATA-box motif. However, more than 80% of promoters in the human genome lack a TATA box, yet the factors and mechanisms regulating transcription at these promoters remain underexplored. In the Stark lab, we aim to systematically address these questions and define the mechanisms of transcriptional regulation in molecular detail.\n\nTo do this, we take an interdisciplinary approach that combines genetic screening, functional genomics, biochemistry, proteomics, structural biology, and synthetic biology. We use a broad range of cutting-edge technologies and actively develop new methods to enable further discoveries.\n\nPreviously, we identified multiple examples of promoter- and enhancer-type-specific regulation in Drosophila, mouse, and human cells. For example, we showed that distinct types of human enhancers require different cofactors for activation [(Neumayr, Haberle et al., 2022)](https://doi.org/10.1038/s41586-022-04779-x). Similarly, housekeeping and developmental enhancers in Drosophila can be repressed only by specific repressor proteins [(Jacobs et al., 2023)](https://www.science.org/doi/10.1126/science.adf6149).\n\n![**Differential requirements of cofactor proteins for enhancer function** (Neumayr, Haberle et al., 2022).\n**a)** Schematic of the experimental approach. HCT116 cells with a COF of interest tagged by an AID were transfected with a genome-wide STARR-seq library and treated with either IAA to degrade the COF or with a mock control. Enhancer activity across the entire human genome was quantified in the two conditions by sequencing and mapping reporter transcripts. **b)** Effects of COF depletion on enhancer activity.](/images/research/Neumayr2022.png)\n\n We develop and use screening methods such as [STARR-seq](/publications/Arnold2013), [STAP-seq](/publications/Arnold2017), [tAD-seq](/publications/Arnold2018), [BARe-seq](/publications/Lorbeer2026) or [ORFtag](/publications/Nemcko2024) to make new discoveries. For example, ORFtag allowed us to identify HCFC1 as a CGI-promoter-specific regulator. We further deciphered the molecular mechanisms underlying HCFC1 function using functional and biochemical assays [(Nemčko, Sabath et al., 2026)](/publications/Nemcko2025).\n\n![**Use of ORFtag for functional screening.**\n **a** Overview of the ORFtag approach. MOI, multiplicity of infection; Pstrong, strong promoter. **b** Schematic view of three different screens for transcriptional activators (green), repressors (blue) or PTGRs (yellow). eGFP, enhanced GFP; Pmin, minimal promoter. **c** Genome browser screenshots of ORFtag integration sites (vertical lines) in positive (+; top) or negative (–; bottom) strand direction, before (background; gray) and after FACS selection at the genomic locus of each activator (Yap1; green), repressor (Zfp57; blue) and PTGR (Cnot9; yellow) hit emerging from ORFtag screens in mES cells. The log2 odds ratio (log2OR) and FDR are indicated.](/images/research/Nemcko2022.png)",
     icon: "Dna",
   },
   {
@@ -184,7 +184,7 @@ export const vacanciesInfo = {
       title: "PhD Students",
       description:
         "We recruit PhD students through the Vienna BioCenter PhD Program. The program offers competitive funding, world-class training, and an international research environment.",
-      applyUrl: "https://training.vbc.ac.at/",
+      applyUrl: "https://training.vbc.ac.at/phd-programme/applications/",
       applyLabel: "VBC PhD Program",
     },
     {
@@ -205,16 +205,16 @@ export const vacanciesInfo = {
 export const contactInfo = {
   heading: "Get in Touch",
   description:
-    "Whether you are interested in our research, looking to collaborate, or considering joining the lab — here is how to find us.",
+    "Whether you are interested in our research, looking to collaborate, or considering joining the lab, here is how to find us.",
     mapEmbedUrl: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5319.780800946297!2d16.400439676775196!3d48.18946314754697!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x476d07592c033617%3A0x98ca58fdd12e7bb8!2sVienna%20Biocenter!5e0!3m2!1sen!2sat!4v1786719324994!5m2!1sen!2sat',
   locationLabel: "Vienna Biocenter 1, Vienna, Austria",
   // Section 1 — "Meet us"
   meetUs: {
     heading: "Meet us",
     description:
-      "The best way to get to know us is in person, and we are regularly present at conferences and seminars — please reach out!",
+      "The best way to get to know us is in person, and we are regularly present at conferences and seminars, please reach out!",
   },
-  // Section 2 heading — "Contact details + location"
+  // Section 2 heading - "Contact details + location"
   detailsHeading: "Contact details & location",
 };
 // ---------------------------------------------------------------------------
